@@ -10,6 +10,16 @@ mobile and performance testing of one system.
 
 Part of my [QA & SDET portfolio](https://github.com/Mcube333/portfolio), alongside the [Playwright](https://github.com/Mcube333/playwright-java-showcase), [Appium](https://github.com/Mcube333/appium-java-mobile-showcase) and [analytics validator](https://github.com/Mcube333/analytics-event-validator) projects.
 
+<p align="center">
+  <a href="#what-it-tests">Coverage</a> ·
+  <a href="#workload-profiles--e-profile">Profiles</a> ·
+  <a href="#slos-thresholds">SLOs</a> ·
+  <a href="#design-decisions">Design</a> ·
+  <a href="#running">Run</a> ·
+  <a href="#docker">Docker</a> ·
+  <a href="#ci">CI</a>
+</p>
+
 ## What it tests
 
 | Script | Journey | Why it matters |
